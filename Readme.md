@@ -2,7 +2,7 @@ LYNARA
 Teknologi • Inovasi • Kreativitas Digital
 
 <p align="center">
-<img src="assets/lynara-logo.png" alt="LYNARA Logo" width="220"/>
+<img src="assets/nb-text.png" alt="LYNARA Logo" width="220"/>
 </p>
 
 <p align="center">

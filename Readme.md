@@ -1,65 +1,65 @@
-LYNARA
-
 <p align="center">
-<img src="assets/nb-text.png" alt="LYNARA Logo" width="260"/>
+  <img src="assets/lynara-logo.png" alt="LYNARA Logo" width="220"/>
 </p>
 
-<h3 align="center">Technology • Innovation • Creativity</h3>
+<h1 align="center">LYNARA</h1>
 
 <p align="center">
-Membangun ide, menciptakan inovasi, dan menghadirkan masa depan digital.
+  <b>Technology • Innovation • Creativity</b><br/>
+  <i>Innovate. Connect. Evolve.</i>
 </p>
 
 <p align="center">
-<a href="https://sylmifa.vercel.app/">
-<strong>🌐 Kunjungi Website</strong>
-</a>
+  Membangun ide, menciptakan inovasi, dan menghadirkan masa depan digital.
 </p>
 
-✦ Tentang LYNARA
+<p align="center">
+  <a href="https://sylmifa.vercel.app/">
+    <img src="https://img.shields.io/badge/Kunjungi%20Website-3478ED?style=for-the-badge&logo=vercel&logoColor=white" alt="Kunjungi Website"/>
+  </a>
+</p>
+
+---
+
+## Tentang LYNARA
 
 LYNARA adalah identitas brand di bidang teknologi yang mengusung inovasi, kreativitas, dan perkembangan digital.
 
-Dengan pendekatan modern dan minimalis, LYNARA hadir sebagai representasi dari semangat untuk terus berkembang, mengeksplorasi teknologi, dan menciptakan sesuatu yang bermakna.
+Dengan pendekatan modern dan minimalis, LYNARA hadir sebagai representasi semangat untuk terus berkembang, mengeksplorasi teknologi, dan menciptakan sesuatu yang bermakna.
 
-🎨 Identitas Visual
-Elemen	Identitas
-Warna Utama	#3478ED
-Warna Sekunder	#65A5F5
-Warna Navy	#183B83
-Tipografi	Serif & Sans-serif
-Gaya Desain	Modern, Minimalis, Futuristik
-Palet Warna
-
-<p>
-<img src="https://placehold.co/100x45/3478ED/FFFFFF?text=3478ED" alt="Primary Blue"/>
-<img src="https://placehold.co/100x45/65A5F5/FFFFFF?text=65A5F5" alt="Light Blue"/>
-<img src="https://placehold.co/100x45/183B83/FFFFFF?text=183B83" alt="Navy"/>
-<img src="https://placehold.co/100x45/111111/FFFFFF?text=111111" alt="Black"/>
-<img src="https://placehold.co/100x45/FFFFFF/183B83?text=FFFFFF" alt="White"/>
-</p>
-
-✧ Filosofi
-Innovation — Selalu terbuka terhadap ide dan teknologi baru.
-Connectivity — Menghubungkan ide, teknologi, dan peluang.
-Precision — Mengutamakan ketelitian dan kualitas.
-Progress — Terus berkembang mengikuti perubahan zaman.
-🚀 Visi
+## Visi
 
 Menjadi identitas brand teknologi yang inovatif, kreatif, dan relevan dengan perkembangan dunia digital.
 
-🌐 Website
+## Nilai Utama
 
-Website LYNARA saat ini masih menggunakan domain sementara:
+| | Nilai | Makna |
+|---|---|---|
+| 💡 | **Innovation** | Selalu terbuka terhadap ide dan teknologi baru. |
+| 🔗 | **Connectivity** | Menghubungkan ide, teknologi, dan peluang. |
+| 🎯 | **Precision** | Mengutamakan ketelitian dan kualitas. |
+| 🚀 | **Progress** | Terus berkembang mengikuti perubahan zaman. |
 
-sylmifa.vercel.app
+## Identitas Visual
 
-Domain akan disesuaikan seiring pengembangan identitas digital LYNARA.
+**Gaya desain:** Modern, Minimalis, Futuristik  
+**Tipografi:** Serif & Sans-serif
+
+### Palet Warna
+
+| Utama | Sekunder | Navy | Hitam | Putih |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="https://placehold.co/90x45/3478ED/FFFFFF?text=3478ED" alt="Primary Blue"/> | <img src="https://placehold.co/90x45/65A5F5/FFFFFF?text=65A5F5" alt="Light Blue"/> | <img src="https://placehold.co/90x45/183B83/FFFFFF?text=183B83" alt="Navy"/> | <img src="https://placehold.co/90x45/111111/FFFFFF?text=111111" alt="Black"/> | <img src="https://placehold.co/90x45/FFFFFF/183B83?text=FFFFFF" alt="White"/> |
+
+## Website
+
+🌐 [sylmifa.vercel.app](https://sylmifa.vercel.app/)
+
+> Website saat ini masih memakai domain sementara. Domain akan disesuaikan seiring pengembangan identitas digital LYNARA.
+
+---
 
 <p align="center">
-<strong>LYNARA</strong>
-<br/>
-<i>Innovate. Connect. Evolve.</i>
-<br/><br/>
-© 2026 LYNARA. All Rights Reserved.
+  <b>LYNARA</b><br/>
+  <sub>© 2026 LYNARA. All Rights Reserved.</sub>
 </p>

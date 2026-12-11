@@ -2,8 +2,6 @@
   <img src="assets/nb-text.png" alt="LYNARA Logo" width="220"/>
 </p>
 
-<h1 align="center">LYNARA</h1>
-
 <p align="center">
   <b>Technology • Innovation • Creativity</b><br/>
   <i>Innovate. Connect. Evolve.</i>
